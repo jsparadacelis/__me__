@@ -123,7 +123,7 @@ export default function About() {
       </div>
 
       <div className={`${sharedStyles.layout} ${aboutStyles.blogIndex}`}>
-        {jobs.reverse().map((job) => {
+        {[...jobs].reverse().map((job) => {
           return (
             <div className={aboutStyles.postPreview} key={job.company}>
               <h3>
