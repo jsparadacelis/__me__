@@ -99,14 +99,18 @@ const jobs = [
     company: "🛒 Mercadona Tech (Valencia, Spain)",
     date: {
       start: "October 2024",
-      end: "",
+      end: "Present",
     },
-    role: "Software Engineer",
+    role: "Product Engineer",
     description:
-      "",
+      "Mercadona Tech builds the technology behind Mercadona's online grocery shop. I work as a Product Engineer, owning features end to end, from design and data modelling to observability and on-call in production.",
     bulletPoints: [
+      "Designed and implemented the new flow of recommendation lists, cutting p90 response time from about 50 seconds to 10 seconds and reducing infrastructure costs by 20%.",
+      "Built the Bizum integration with two other engineers: callback-based confirmation, idempotent order updates and polling for web and mobile (~3K orders/day, +5% sales).",
+      "Contributed to the redesign of the delivery and address management system, cutting address errors by half during peak season (summer).",
+      "Deployed services on Kubernetes and handled on-call incidents with Grafana, Prometheus and Elasticsearch.",
     ],
-    tools: "Python · Django",
+    tools: "Python · Django · PostgreSQL · Kubernetes · Grafana · Prometheus · Elasticsearch",
   }
 ]
 
