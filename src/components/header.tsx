@@ -7,6 +7,7 @@ import styles from '../styles/header.module.css'
 const navItems: { label: string; page?: string; link?: string }[] = [
   { label: 'Home 🏠', page: '/' },
   { label: 'Experience 💻', page: '/about' },
+  { label: 'Projects 🛠️', page: '/projects' },
   { label: 'Blog 🤔', page: '/blog' },
 ]
 
