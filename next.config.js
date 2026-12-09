@@ -42,9 +42,9 @@ if (!BLOG_INDEX_ID) {
 }
 
 module.exports = {
-  webpack(cfg, { dev, isServer }) {
+  webpack(cfg, { dev, isServer, nextRuntime }) {
     // only compile build-rss in production server build
-    if (dev || !isServer) return cfg
+    if (dev || !isServer || nextRuntime !== 'nodejs') return cfg
 
     // we're in build mode so enable shared caching for Notion data
     process.env.USE_CACHE = 'true'
