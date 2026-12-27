@@ -1,12 +1,10 @@
-.layout img {
-  margin: auto;
-  max-width: 98%;
-  display: block;
-  height: auto;
-  border-radius: 10%;
+.layout {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
 }
 
-.layout h1,
-.layout h2 {
-  text-align: center;
+.layout img {
+  max-width: 100%;
+  height: auto;
 }

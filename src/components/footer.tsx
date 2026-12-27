@@ -1,42 +1,20 @@
-import contactStyles from '../styles/contact.module.css'
-
 import ExtLink from './ext-link'
-import GitHub from '../components/svgs/github'
-import Twitter from '../components/svgs/twitter'
-import LinkedIn from '../components/svgs/linkedin'
-
-const contacts = [
-  {
-    Comp: Twitter,
-    alt: 'twitter icon',
-    link: 'https://twitter.com/jsparadacelis',
-  },
-  {
-    Comp: GitHub,
-    alt: 'github icon',
-    link: 'https://github.com/jsparadacelis',
-  },
-  {
-    Comp: LinkedIn,
-    alt: 'linkedin icon',
-    link: 'https://www.linkedin.com/in/jsparadacelis/',
-  },
-]
+import styles from '../styles/footer.module.css'
 
 export default function Footer() {
   return (
-    <>
-      <footer>
-        <div className={contactStyles.links}>
-          {contacts.map(({ Comp, link, alt }) => {
-            return (
-              <ExtLink key={link} href={link} aria-label={alt}>
-                <Comp height={32} />
-              </ExtLink>
-            )
-          })}
-        </div>
-      </footer>
-    </>
+    <footer className={styles.footer}>
+      <p>
+        Write to me at{' '}
+        <a href="mailto:parada.celis@gmail.com">parada.celis@gmail.com</a>. I'm
+        also on{' '}
+        <ExtLink href="https://www.linkedin.com/in/jsparadacelis/">
+          LinkedIn
+        </ExtLink>
+        , <ExtLink href="https://github.com/jsparadacelis">GitHub</ExtLink>,{' '}
+        <ExtLink href="https://twitter.com/jsparadacelis">Twitter</ExtLink> and{' '}
+        <ExtLink href="https://leetcode.com/jsparadacelis/">LeetCode</ExtLink>.
+      </p>
+    </footer>
   )
 }
